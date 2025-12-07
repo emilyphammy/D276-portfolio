@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1">
+        <title>Career Goals</title>
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <h1>Career Goals</h1>
+        </header>
+        <nav>
+            <a href="resume.html">Resume</a>
+            <a href="cover-letter.html">Cover Letter</a>
+            <a href="#">Career Goals</a>
+        </nav>
+        <main>
+            <section>
+                <p class="letter">
+                    I am aiming to finish this Bachelor's program within a year and hope to find an internship for the summer of 2026.
+                    I want to make the switch from my current career because my values do not align with the people I would have to work for
+                    should I stay in the field in forensics. I would like to be proud of the company I work for. The dream is to move to
+                    New York City, and combining some of my interests with my work would also be desirable. Music is one of my greatest loves
+                    and the biggest source of joy in my life, and I very much enjoy being active through running and rock climbing, so I believe
+                    working for a company that helps people enjoy these things as well would be very exciting.
+                </p>
+                <section id="media">
+                    <img src="media/nyc.JPG" alt="Medal Monday in front of the Brooklyn Bridge" width="480px">
+                    <img src="media/concert.JPG" alt="Bastille at the United Theater in Los Angeles" width="480px">
+                    <video autoplay muted loop height="480px">
+                        <source src="media/mile26.MP4">
+                    </video>
+                </section>
+                <br>
+                <audio controls>
+                    <source src="media/warmth.mp3">Audio is not supported by this browser.
+                </audio>
+            </section>
+            <form id="contact-me" action="https://wp.zybooks.com/form-viewer.php" method="POST">
+                <fieldset>
+                    <legend>Contact Me</legend>
+                    <label for="firstname">First name</label>
+                    <input type="text" id="firstname" name="firstname"> 
+                    <br>
+                    <label for="lastname">Last name</label>
+                    <input type="text" id="lastname" name="lastname">
+                    <br>
+                    <label for="company">Company name</label>
+                    <input type="text" id="company" name="company">
+                    <br>
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email">
+                    <br>
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="phone">
+                    <br>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" cols="70"></textarea>
+                    <br>
+                    <label>Best contact time</label>
+                        <input type="radio" id="am" name="time" value="am">
+                        <label for="am">A.M.</label>
+                        <input type="radio" id="pm" name="time" value="pm">
+                        <label for="pm">P.M.</label>
+                        <input type="radio" id="anytime" name="time" value="anytime">
+                        <label for="anytime">Anytime</label>
+                    <br>
+                    <label>Best contact method</label>
+                    <select>
+                        <option value="phone">Phone</option>
+                        <option value="email">Email</option>
+                        <option value="text">Text</option>
+                    </select>
+                    <br>
+                    <input type="submit">
+                </fieldset>
+            </form>
+        </main>
+        <footer>
+            <p><em>Photos taken by Nicole Pham and Emily Pham. Video taken by Allison Liang. Audio taken from a video taken by Emily Pham.</em></p>
+            <h4>&copy Pham</h4>
+        </footer>
+    </body>
+</html>
